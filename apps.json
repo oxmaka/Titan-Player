@@ -1,0 +1,32 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "fr.oxmaka.titanplayer",
+      "title": "Titan Player",
+      "iconUri": "https://raw.githubusercontent.com/oxmaka/Titan-Player/main/icon.png",
+      "manifest": {
+        "id": "fr.oxmaka.titanplayer",
+        "title": "Titan Player",
+        "iconUri": "https://raw.githubusercontent.com/oxmaka/Titan-Player/main/icon.png",
+        "version": "0.3.0",
+        "type": "web",
+        "appDescription": "Version 0.3.0 pour webOS 6. Sélection personnelle, liste à regarder, calendrier TVmaze, alertes dans le lecteur et langues. Aucun abonnement fourni.",
+        "sourceUrl": "https://github.com/oxmaka/Titan-Player",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/oxmaka/Titan-Player/releases/download/v0.3.0/fr.oxmaka.titanplayer_0.3.0_all.ipk",
+        "ipkHash": {
+          "sha256": "82ba248443ee67934cb1bb28e05561f54faff778664dceb1b70a415c9974b586"
+        },
+        "ipkSize": 360160
+      },
+      "pool": "main",
+      "shortDescription": "Version 0.3.0 pour webOS 6. Sélection personnelle, liste à regarder, calendrier TVmaze, alertes dans le lecteur et langues. Aucun abonnement fourni."
+    }
+  ]
+}
